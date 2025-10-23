@@ -1,0 +1,18 @@
+{
+  "info": {
+    "name": "Phantasm API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:4000" },
+    { "key": "adminToken", "value": "" },
+    { "key": "customerToken", "value": "" }
+  ],
+  "item": [
+    { "name": "Health", "request": { "method": "GET", "url": "{{baseUrl}}/health" } },
+    { "name": "Users Login", "request": { "method": "POST", "url": "{{baseUrl}}/api/users/login", "body": { "mode": "raw", "raw": "{\n  \"email\": \"admin@example.com\",\n  \"password\": \"password\"\n}" }, "header": [{"key":"Content-Type","value":"application/json"}] } },
+    { "name": "Customers Login", "request": { "method": "POST", "url": "{{baseUrl}}/api/customers/login", "body": { "mode": "raw", "raw": "{\n  \"email\": \"customer@example.com\",\n  \"password\": \"password\"\n}" }, "header": [{"key":"Content-Type","value":"application/json"}] } }
+  ]
+}
+
+
